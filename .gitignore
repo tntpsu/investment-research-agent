@@ -1,0 +1,12 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.sqlite3
+google-sheets-*.json
+*.pem
+*.key
+.DS_Store
+short-logs.txt
